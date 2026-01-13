@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <title>Red Hat Enterprise Linux - Modern OS Platform</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/42d5adcbca.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="navbar-content">
+          <div class="logo">🎩 Red Hat</div>
+          <div class="nav-links">
+            <a href="#home">Beranda</a>
+            <a href="#features">Fitur</a>
+            <a href="#sejarah">Sejarah</a>
+            <a href="#articles">Artikel</a>
+            <a href="#blog">Distro</a>
+            <a href="#newsletter" class="btn-primary">Get Started</a>
+          </div>
+          <div class="menu-toggle" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">🚀 Enterprise Linux Solutions</div>
+          <h1>
+            The Operating System for
+            <span class="highlight">Enterprise Innovation</span>
+          </h1>
+          <p>
+            Red Hat adalah perusahaan yang menyediakan berbagai solusi 
+            perangkat lunak berbasis sumber terbuka (open-source) untuk 
+            membantu kebutuhan dan operasional bisnis.
+          </p>
+          <div class="hero-buttons">
+            <a href="#features" class="btn-primary">Explore Features</a>
+            <a href="#articles" class="btn-secondary">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image"></div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+      <div class="container">
+        <div class="section-title fade-in">
+          <h2>Keunggulan dan Kelemahan Red Hat Enterprise Linux</h2>
+        </div>
+
+        <!-- Kelebihan Section -->
+        <div class="section-subtitle fade-in">
+          <h3>✨ Keunggulan</h3>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card fade-in">
+            <div class="feature-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>Keamanan</h3>
+            <p>
+              Keamanan tingkat enterprise dengan sertifikasi Common Criteria dan
+              FIPS 140-2. Dilengkapi SELinux untuk kontrol akses mandatory yang
+              canggih.
+            </p>
+          </div>
+
+          <div class="feature-card fade-in">
+            <div class="feature-icon">
+              <i class="fas fa-server"></i>
+            </div>
+            <h3>Stabilitas</h3>
+            <p>
+              Dukungan teknis yang kuat dan komitmen terhadap perbaikan bug
+              secara terus-menerus menjadikan RHEL pilihan aman bagi perusahaan
+              yang mengutamakan stabilitas.
+            </p>
+          </div>
+
+          <div class="feature-card fade-in">
+            <div class="feature-icon">
+              <i class="fas fa-headset"></i>
+            </div>
+            <h3>Fleksibilitas</h3>
+            <p>
+              RHEL dapat diimplementasikan di berbagai lingkungan, mulai dari
+              server fisik, virtual, hingga cloud. Sistem operasional ini
+              menyesuaikan diri dengan integrasi lingkungan IT yang berbeda.
+            </p>
+          </div>
+        </div>
+
+        <!-- Kekurangan Section -->
+        <div class="section-subtitle fade-in">
+          <h3>⚠️ Kelemahan</h3>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card fade-in">
+            <div class="feature-icon">
+              <i class="fas fa-cloud"></i>
+            </div>
+            <h3>Biaya</h3>
+            <p>
+              RHEL adalah software berlisensi yang membutuhkan biaya
+              berlangganan. Harga yang diterapkan mungkin menjadi tantangan
+              tersendiri bagi organisasi kecil atau individu yang memiliki
+              anggaran terbatas.
+            </p>
+          </div>
+
+          <div class="feature-card fade-in">
+            <div class="feature-icon">
+              <i class="fas fa-code-branch"></i>
+            </div>
+            <h3>Konfigurasi</h3>
+            <p>
+              Proses konfigurasi mengharuskan adanya pemahaman teknis mendalam.
+              Hal ini terkadang menjadi penghalang bagi pengguna yang terbiasa
+              dengan sistem operasi yang lebih sederhana.
+            </p>
+          </div>
+
+          <div class="feature-card fade-in">
+            <div class="feature-icon">
+              <i class="fas fa-sync-alt"></i>
+            </div>
+            <h3>Versi yang berubah-ubah</h3>
+            <p>
+              Pembaruan dan peningkatan pada RHEL sering dilakukan, kadangkala
+              membuat pengguna merasa tertinggal. Proses ini bisa memerlukan
+              adaptasi yang konstan dari tim IT.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+      <div class="section-title fade-in">
+        <h2 style="color: red">
+          Jumlah Pengguna <br />
+          Red Hat Enterprise Linux (RHEL)
+        </h2>
+      </div>
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item fade-in">
+            <span class="stat-number" data-target="13012">0</span>
+            <div class="stat-label">Jumlah perusahaan</div>
+          </div>
+          <div class="stat-item fade-in">
+            <span class="stat-number" data-target="695">0</span>
+            <div class="stat-label">Klien Software</div>
+          </div>
+          <div class="stat-item fade-in">
+            <span class="stat-number" data-target="557">0</span>
+            <div class="stat-label">Manage-Service</div>
+          </div>
+          <div class="stat-item fade-in">
+            <span class="stat-number" data-target="534">0</span>
+            <div class="stat-label">Layanan Cloud</div>
+          </div>
+          <div class="stat-item fade-in">
+            <span class="stat-number" data-target="480">0</span>
+            <div class="stat-label">Keamanan</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <br /><br /><br /><br />
+    <div class="section-title fade-in" id="sejarah">
+      <span class="section-badge">Perjalanan Linux RedHat?</span>
+      <h2>Sejarah Red Hat Enterprise Linux</h2>
+    </div>
+
+    <div class="timeline-container">
+      <div class="timeline-line"></div>
+      <div class="timeline-line-progress"></div>
+
+      <div class="timeline-item">
+        <div class="timeline-content">
+          <div class="timeline-year">1993</div>
+          <div class="timeline-text">
+            Red Hat lahir dari kolaborasi Marc Ewing dan Bob Young, dengan nama
+            yang terinspirasi dari topi merah Ewing. Pada periode ini logo
+            berevolusi hingga munculnya ikon Shadowman yang digunakan saat IPO
+            1999.
+          </div>
+        </div>
+        <div class="timeline-dot"></div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-content">
+          <div class="timeline-year">2000</div>
+          <div class="timeline-text">
+            Red Hat beralih dari penjualan Linux dalam kemasan ke model
+            langganan dengan RHEL dan membentuk Fedora sebagai proyek komunitas.
+            Fokus perusahaan bergeser pada demokratisasi teknologi dan penguatan
+            ekosistem open source.
+          </div>
+        </div>
+        <div class="timeline-dot"></div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-content">
+          <div class="timeline-year">2007</div>
+          <div class="timeline-text">
+            Di bawah Jim Whitehurst, Red Hat tumbuh pesat hingga melampaui
+            pendapatan miliaran dolar, sambil memperkuat misi sebagai katalis
+            komunitas open source. Tahun 2018 mereka memperkenalkan logo baru
+            melalui Open Brand Project.
+          </div>
+        </div>
+        <div class="timeline-dot"></div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-content">
+          <div class="timeline-year">2019</div>
+          <div class="timeline-text">
+            Setelah diakuisisi IBM, Red Hat tetap beroperasi secara independen
+            dengan nilai open source yang sama. Perusahaan memperluas portofolio
+            cloud, otomasi, dan aplikasi enterprise di bawah kepemimpinan Paul
+            Cormier dan kemudian Matt Hicks.
+          </div>
+        </div>
+        <div class="timeline-dot"></div>
+      </div>
+    </div>
+
+    <!-- Articles Section -->
+    <section id="articles" class="articles">
+      <div class="container">
+        <div class="section-title fade-in">
+          <span class="section-badge">Petunjuk Instalasi</span>
+          <h2>Panduan Memulai Red Hat Enterprise Linux</h2>
+          <p>
+            Pelajari segala hal tentang RHEL mulai dari instalasi dan konfigurasi
+          </p>
+        </div>
+
+        <div class="article-card fade-in">
+          <div class="article-image">
+            <img
+              src="images/tes.png"
+              alt="Red Hat Installation"
+            />
+          </div>
+          <div class="article-content">
+            <span class="article-category">Getting Started</span>
+            <h3>Instalasi dan Konfigurasi RHEL 9</h3>
+            <p>
+              Panduan step-by-step instalasi Red Hat Enterprise Linux 9, dari
+              persiapan media instalasi, partisi disk, konfigurasi network,
+              hingga post-installation setup untuk environment production.
+            </p>
+            <a href="https://docs-redhat-com.translate.goog/en/documentation/red_hat_enterprise_linux/7/html/installation_guide/chap-simple-install?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc" class="read-more">
+              Baca Selengkapnya <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog-section">
+      <div class="container">
+        <div class="section-title fade-in">
+          <span class="section-badge">Kenali Distronya</span>
+          <h2>Jenis-Jenis Distribusinya</h2>
+          <p>Kenali Distro Keluarganya Red Hat</p>
+        </div>
+
+        <div class="blog-grid">
+          <div class="blog-card fade-in">
+            <div class="blog-image">
+              <img src="images/red.png" alt="Ansible Automation" />
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span class="blog-category">Enterprise</span>
+              </div>
+              <h3>Red Hat Enterprise Linux</h3>
+              <p>
+                Sistem Operasi (OS) Linux Komersial yang berfokus pada pasar enterprise (perusahaan). Dikenal karena stabilitas, 
+                keamanan, dan dukungan jangka panjang berbayar.
+              </p>
+              <p>
+                <h3>Ciri & Fitur Utama</h3>
+                <ul>
+                    <li>Support resmi berbayar dari Red Hat</li>
+                    <li>Stabilitas sangat tinggi (fitur dipilih ketat, jarang berubah)</li>
+                    <li>Sertifikasi enterprise (SAP, IBM, Dell, Oracle, VMware, dsb)</li>
+                    <li>Lifecycle panjang (10+ tahun dukungan)</li>
+                    <li>Update sangat terkontrol (dihardening &amp; dites lama)</li>
+                    <li>Cocok untuk perusahaan, server production, data center</li>
+                </ul>
+              </p>
+            </div>
+          </div>
+
+          <div class="blog-card fade-in">
+            <div class="blog-image">
+              <img src="images/centos.jpeg" alt="Cloud Migration" />
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span class="blog-category">Free RHEL Clone</span>
+              </div>
+              <h3>CentOS</h3>
+              <p>
+                OS Linux gratis merupakan klon biner (dibuat ulang dari kode sumber) RHEL, 
+                menawarkan stabilitas enterprise tanpa biaya langganan Red Hat. Pada akhir 2021,
+                CentOS dihentikan dari klon RHEL stabil dan digantikan dengan CentOS Stream
+              </p>
+              <p>
+               <h3>Ciri & Fitur Utama</h3>
+              <ul>
+                    <li>Rolling-release ringan</li>
+                    <li>Menjadi preview untuk RHEL (calon paket RHEL datang dari sini)</li>
+                    <li>Lebih stabil dari Fedora, tapi lebih baru dari RHEL</li>
+                    <li>Gratis</li>
+                    <li>Cocok untuk: DevOps, QA/Tester ,Perusahaan yang ingin tahu “RHEL berikutnya seperti apa”</li>
+               </ul>
+               </p>
+            </div>
+          </div>
+
+          <div class="blog-card fade-in">
+            <div class="blog-image">
+              <img src="images/fedora.jpeg" alt="Performance" />
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span class="blog-category">Stability</span>
+              </div>
+              <h3>Fedora</h3>
+              <p>
+                OS Linux Komunitas berfungsi sebagai "laboratorium" untuk teknologi Linux terbaru. 
+                Ini adalah versi hulu (upstream) tempat fitur baru diuji sebelum masuk ke RHEL.
+                Bahkan, pendiri Linux sendiri, Linus Thorvalds, mengakui kestabilan arsitektur
+                prosesor yang dimiliki fedora
+              </p>
+              <p>
+                <h2>Ciri & Fitur Utama</h2>
+                <ul>
+                    <li>Distro paling terbaru dalam keluarga Red Hat</li>
+                    <li>Teknologi baru dicoba &amp; diuji di Fedora sebelum masuk RHEL</li>
+                    <li>Rilis cepat (sekitar 2 kali setahun)</li>
+                    <li>Gratis &amp; open-source</li>
+                    <li>Cocok untuk developer, penelitian, dan pencinta fitur terbaru</li>
+                </ul>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section id="newsletter" class="newsletter">
+      <div class="container">
+        <div class="newsletter-content fade-in">
+          <h2>🎯 Stay Updated with Red Hat</h2>
+          <p>
+            Dapatkan tips, tutorial, dan update terbaru tentang Red Hat
+            Enterprise Linux langsung ke inbox Anda.
+          </p>
+          <form
+            class="newsletter-form"
+            onsubmit="event.preventDefault(); alert('Terima kasih sudah subscribe!');"
+          >
+            <input type="email" placeholder="Masukkan email Anda" required />
+            <button type="submit">Subscribe Now</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <h3>🎩 Red Hat</h3>
+            <p>
+              The world's leading provider of enterprise open source solutions,
+              using a community-powered approach to deliver high-performing
+              Linux, cloud, container, and Kubernetes technologies.
+            </p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+
+          </div>
+          <div class="footer-links">
+            <h4>Products</h4>
+            <ul>
+              <li><a href="https://www.redhat.com/en/store">Buy Redhat</a></li>
+              <li><a href="https://www.redhat.com/en/products/trials">Redhat Trial</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="https://docs.redhat.com/en">Documentation</a></li>
+              <li><a href="https://www.redhat.com/en/services/training-and-certification">Training</a></li>
+              <li><a href="https://www.redhat.com/en/services/training-and-certification">Certification</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="https://www.redhat.com/en/about/social">Socials</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2025 Red Hat Enterprise Linux. All rights reserved. Made with
+            ❤️ for the Linux community. 
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
